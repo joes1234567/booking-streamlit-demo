@@ -1,0 +1,16 @@
+# SQLite 執行期檔案（不進版控；雲端為 ephemeral）
+bookings.db
+bookings.db-wal
+bookings.db-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+
+# mutation testing 備份殘留
+*.backup
